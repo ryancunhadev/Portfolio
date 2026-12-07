@@ -1,60 +1,48 @@
 import { createContext, useContext, useState, useEffect } from "react";
-import { obterProjetosGithubPessoal, obterProjetosGithubOrganizacao } from "../services/repoGitHub";
 
 const ProjetosContext = createContext(null);
 
-const ordenarMaisRecentes = (lista) => {
-    return [...lista].sort((a, b) => new Date(b.dataAtualizacao).getTime() - new Date(a.dataAtualizacao).getTime())
+async function carregarDadosGithub() {
+    const CHAVE_CACHE = "cache";
+    const salvo = sessionStorage.getItem(CHAVE_CACHE);
+
+    if (salvo) {
+        const dadosCache = JSON.parse(salvo);
+        if (Date.now() < dadosCache.expiraEm) {
+            return dadosCache;
+        }
+    }
+
+    const resposta = await fetch("/api/github");
+    if (!resposta.ok) {
+        throw new Error("Falha ao buscar dados do GitHub");
+    }
+
+    const dados = await resposta.json();
+    sessionStorage.setItem(CHAVE_CACHE, JSON.stringify(dados));
+    return dados;
 }
 
 export function ProjetosProvider({ children }) {
+    const [sobre, setSobre] = useState(null);
     const [projetos, setProjetos] = useState([]);
     const [carregando, setCarregando] = useState(true);
-    const [erro, setErro] = useState(false);
+    const [erro, setErro] = useState(null);
 
     useEffect(() => {
-        const controller = new AbortController();
-
-        async function carregarProjetos() {
-            try {
-                setCarregando(true);
-
-                const [pessoais, orgs] = await Promise.all([
-                    obterProjetosGithubPessoal(controller.signal),
-                    obterProjetosGithubOrganizacao(controller.signal)
-                ]);
-
-                const todosProjetos = [...pessoais, ...orgs];
-
-                setProjetos(ordenarMaisRecentes(todosProjetos));
-            } catch (err) {
-                if (err.name !== "AbortError") {
-                    console.error("Erro ao carregar projetos:", err);
-                    setErro(true);
-                }
-            } finally {
-                if (!controller.signal.aborted) {
-                    setCarregando(false);
-                }
-            }
-        }
-
-        carregarProjetos();
-
-        return () => controller.abort();
+        carregarDadosGithub().then((dados) => {
+            setSobre(dados.sobre);
+            setProjetos(dados.repositorios || []);
+        }).catch((err) => setErro(err.message)).finally(() => setCarregando(false));
     }, []);
 
     return (
-        <ProjetosContext.Provider value={{ projetos, carregando, erro }}>
+        <ProjetosContext.Provider value={{ sobre, projetos, carregando, erro }}>
             {children}
         </ProjetosContext.Provider>
-    )
+    );
 }
 
 export function useProjetos() {
-    const context = useContext(ProjetosContext);
-
-    if (!context) throw new Error("useProjetos deve ser usado dentro de um ProjetosProvider");
-
-    return context;
+    return useContext(ProjetosContext);
 }

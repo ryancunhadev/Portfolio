@@ -11,12 +11,6 @@ AOS.init({
   offset: 100
 });
 
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/serviceWorker.js")
-  })
-}
-
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <HelmetProvider>

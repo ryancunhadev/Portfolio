@@ -1,155 +1,143 @@
-# Ryan Cunha
-        
-> Portfólio pessoal de Ryan Cunha, desenvolvedor de Web Full-Stack, apresenta projetos, experiências, habilidades técnicas e tecnologias utilizadas no desenvolvimento em diversas áreas.
+# Portfólio - Ryan Cunha
 
-## Rede Socias
+> Portfólio pessoal de Ryan Cunha, desenvolvedor Web Full-Stack, apresentando projetos, experiências, habilidades técnicas e tecnologias utilizadas no desenvolvimento.
 
-- Twitter / X: https://x.com/ryancunhadev
-- GitHub: https://github.com/ryancunhadev
-- LinkedIn: https://www.linkedin.com/in/ryancunhadev
+## Páginas principais
 
-## Páginas principais do portfólio
+- [Início](https://ryancunha.vercel.app): Portfólio de Ryan Cunha, Desenvolvedor Full Stack.
+- [Projetos](https://ryancunha.vercel.app/projetos): Confira os projetos desenvolvidos por Ryan Cunha.
+- [Sobre](https://ryancunha.vercel.app/sobre): Conheça Ryan Cunha, sua trajetória e experiência como Desenvolvedor Full Stack.
+- [Curriculos / CV](https://ryancunha.vercel.app/curriculos): Confira o currículo de Ryan Cunha.
 
-- [Início](https://ryancunha.vercel.app/)
-- [Projetos](https://ryancunha.vercel.app/projetos)
-- [Sobre](https://ryancunha.vercel.app/sobre)
-- [Curriculos / CV](https://ryancunha.vercel.app/curriculos)
+## Redes Sociais
+
+- [Twitter / X](https://x.com/ryancunhadev)
+- [GitHub](https://github.com/ryancunhadev)
 
 ## Projetos
 
-### InterfoneDigital 
+### InterfoneDigital
 
 - Linguagem: CSS
 - Descrição: Descrição indisponível
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/InterfoneDigital
-- Página do projeto: https://ryancunha.vercel.app/projetos/989296158
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/InterfoneDigital
 
-### Caca-niqueis 
+### Caca-niqueis
 
 - Linguagem: CSS
 - Descrição: Descrição indisponível
-- Topicos: web
-- Link do repositório no GitHub: https://github.com/estudos-ryan/Caca-niqueis
-- Página do projeto: https://ryancunha.vercel.app/projetos/993068547
+- Tópicos: web
+- Repositório: https://github.com/estudos-ryan/Caca-niqueis
 
-### Moeda 
+### Moeda
 
 - Linguagem: HTML
 - Descrição: Conversora de moeda
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/Moeda
-- Página do projeto: https://ryancunha.vercel.app/projetos/1036192501
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/Moeda
 
-### VerificarCartao 
+### VerificarCartao
 
 - Linguagem: CSS
 - Descrição: Veja se seu cartão vazou na internet [MEME]
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/VerificarCartao
-- Página do projeto: https://ryancunha.vercel.app/projetos/1047512956
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/VerificarCartao
 
-### Gerador-De-Bordas 
+### Gerador-De-Bordas
 
 - Linguagem: HTML
 - Descrição: Geração de bordas para CSS
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/Gerador-De-Bordas
-- Página do projeto: https://ryancunha.vercel.app/projetos/1056367357
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/Gerador-De-Bordas
 
-### Calculadora-JurosCompostos 
+### Calculadora-JurosCompostos
 
 - Linguagem: HTML
 - Descrição: Calculadora de juros compostos
-- Topicos: web
-- Link do repositório no GitHub: https://github.com/estudos-ryan/Calculadora-JurosCompostos
-- Página do projeto: https://ryancunha.vercel.app/projetos/1056410400
+- Tópicos: web
+- Repositório: https://github.com/estudos-ryan/Calculadora-JurosCompostos
 
-### CRUD 
+### CRUD
 
 - Linguagem: JavaScript
 - Descrição: CRUD - (CRIAR, LER, ATUALIZAR e DELETAR)
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/CRUD
-- Página do projeto: https://ryancunha.vercel.app/projetos/1056842235
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/CRUD
 
-### Guitar-Hero 
+### Guitar-Hero
 
 - Linguagem: JavaScript
 - Descrição: Simulador de Guitar Hero
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/Guitar-Hero
-- Página do projeto: https://ryancunha.vercel.app/projetos/1061382034
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/Guitar-Hero
 
-### TO-DO-LIST 
+### TO-DO-LIST
 
 - Linguagem: CSS
 - Descrição: Descrição indisponível
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/TO-DO-LIST
-- Página do projeto: https://ryancunha.vercel.app/projetos/1062658554
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/TO-DO-LIST
 
-### delivery-api 
+### delivery-api
 
 - Linguagem: Java
 - Descrição: Descrição indisponível
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/delivery-api
-- Página do projeto: https://ryancunha.vercel.app/projetos/1106768683
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/delivery-api
 
-### app-notas 
+### app-notas
 
 - Linguagem: JavaScript
 - Descrição: O app-notas é um aplicativo móvel em React Native (Expo) para gerenciar notas e estoque pessoal com armazenamento local no dispositivo.
-- Topicos: mobile
-- Link do repositório no GitHub: https://github.com/estudos-ryan/app-notas
-- Página do projeto: https://ryancunha.vercel.app/projetos/1159582389
+- Tópicos: mobile
+- Repositório: https://github.com/estudos-ryan/app-notas
 
-### EncurtadorLink 
+### EncurtadorLink
 
 - Linguagem: JavaScript
 - Descrição: Encurtador de Links com Temporarizador
-- Topicos: api, express-js
-- Link do repositório no GitHub: https://github.com/estudos-ryan/EncurtadorLink
-- Página do projeto: https://ryancunha.vercel.app/projetos/1300992462
+- Tópicos: api, express-js
+- Repositório: https://github.com/estudos-ryan/EncurtadorLink
 
-### LocalTempMail 
+### LocalTempMail
 
 - Linguagem: HTML
 - Descrição: Descrição indisponível
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/LocalTempMail
-- Página do projeto: https://ryancunha.vercel.app/projetos/1301054078
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/LocalTempMail
 
-### WebScraper 
+### WebScraper
 
 - Linguagem: JavaScript
 - Descrição: Descrição indisponível
-- Topicos: Nenhuma informada
-- Link do repositório no GitHub: https://github.com/estudos-ryan/WebScraper
-- Página do projeto: https://ryancunha.vercel.app/projetos/1304432475
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/WebScraper
 
-### MP3Player 
+### MP3Player
 
 - Linguagem: Java
 - Descrição: MP3 Player criado com JavaFX
-- Topicos: java, javafx, maven
-- Link do repositório no GitHub: https://github.com/estudos-ryan/MP3Player
-- Página do projeto: https://ryancunha.vercel.app/projetos/1304590505
+- Tópicos: java, javafx, maven
+- Repositório: https://github.com/estudos-ryan/MP3Player
 
-### ExcelMerge 
+### ExcelMerge
 
 - Linguagem: TypeScript
 - Descrição: Uma ferramenta que diretamente no navegador, permite importar múltiplas planilhas
-- Topicos: excel, typescript
-- Link do repositório no GitHub: https://github.com/estudos-ryan/ExcelMerge
-- Página do projeto: https://ryancunha.vercel.app/projetos/1328174793
+- Tópicos: excel, typescript
+- Repositório: https://github.com/estudos-ryan/ExcelMerge
 
-### YoutubeDownloader 
+### YoutubeDownloader
 
 - Linguagem: JavaScript
 - Descrição: Download de vídeos e músicas do YouTube
-- Topicos: api, express, youtube-downloader
-- Link do repositório no GitHub: https://github.com/estudos-ryan/YoutubeDownloader
-- Página do projeto: https://ryancunha.vercel.app/projetos/1344231493
+- Tópicos: api, express, youtube-downloader
+- Repositório: https://github.com/estudos-ryan/YoutubeDownloader
 
+### NotepadOnline
+
+- Linguagem: JavaScript
+- Descrição: Bloco de notas online simples para criar, editar e compartilhar diretamente pelo navegador.
+- Tópicos: Nenhum informado
+- Repositório: https://github.com/estudos-ryan/NotepadOnline

@@ -4,3 +4,4 @@ Allow: /
 Disallow: /404
 
 Sitemap: https://ryancunha.vercel.app/sitemap.xml
+LLMs-Txt: https://ryancunha.vercel.app/llms.txt
