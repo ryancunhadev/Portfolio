@@ -2,25 +2,7 @@ import { CardProjeto } from "../../components/cards/cards";
 import { useProjetos } from "../../contexts/ProjetosContext";
 
 export default function Projeto() {
-    const { projetos, carregando, erro } = useProjetos();
-
-    if (carregando) {
-        return (
-            <section className="mx-auto max-w-3xl px-6 py-24 flex justify-center items-center">
-                <div role="status" aria-label="Carregando" className="w-8 h-8 rounded-full border-2 border-white/15 border-t-white animate-spin" />
-            </section>
-        )
-    }
-
-    if (erro || !projetos) {
-        return (
-            <section className="mx-auto max-w-3xl px-6 py-24 text-center">
-                <p className="text-sm text-neutral-400">
-                    Não foi possível carregar as informações.
-                </p>
-            </section>
-        );
-    }
+    const { projetos } = useProjetos();
 
     return (
         <div className="m-4">

@@ -12,7 +12,7 @@ export function CardProjeto({ repo }) {
         <Link to={`/projetos/${repo.id}`} className="group flex flex-col h-full bg-[#0b0b0b] border border-[#222222] rounded-md overflow-hidden transition-colors duration-300">
             <div className="relative aspect-video w-full bg-[#121212] border-b border-[#222222] overflow-hidden">
                 {imagemCapa ? (
-                    <img src={imagemCapa} alt={`Capa do projeto ${repo.name}`} loading="lazy" className="w-full h-full object-cover object-center" />
+                    <img src={imagemCapa} alt={`Capa do projeto ${repo.name}`} loading="lazy" fetchPriority="auto" className="w-full h-full object-cover object-center" />
                 ) : (
                     <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-linear-to-br from-[#161616] to-[#0a0a0a] select-none">
                         <span className="text-xs font-mono uppercase tracking-[0.25em] text-neutral-600 mb-2">

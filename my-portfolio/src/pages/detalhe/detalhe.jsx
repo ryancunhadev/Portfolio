@@ -1,4 +1,5 @@
 import { useParams, Link, Navigate } from "react-router-dom";
+import { CardProjeto } from "../../components/cards/cards";
 import ReadmeConteudo from "../../components/readme/readme";
 import { useProjetos } from "../../contexts/ProjetosContext";
 
@@ -13,29 +14,7 @@ function formatarData(dataISO) {
 
 export default function DetalhePagina() {
     const { id } = useParams();
-    const { projetos, carregando, erro } = useProjetos();
-
-    if (carregando) {
-        return (
-            <section className="mx-auto max-w-4xl px-6 py-24 flex justify-center items-center">
-                <div
-                    role="status"
-                    aria-label="Carregando"
-                    className="w-8 h-8 rounded-full border-2 border-white/15 border-t-white animate-spin"
-                />
-            </section>
-        );
-    }
-
-    if (erro || !projetos) {
-        return (
-            <section className="mx-auto max-w-4xl px-6 py-24 text-center">
-                <p className="text-sm text-neutral-400">
-                    Não foi possível carregar as informações.
-                </p>
-            </section>
-        );
-    }
+    const { projetos } = useProjetos();
 
     const projeto = projetos.find((p) => p.id.toString() === id?.toString());
 
@@ -47,22 +26,14 @@ export default function DetalhePagina() {
     const ownerAvatar = projeto.avatar_url || projeto.owner?.avatar_url;
     const repoUrl = projeto.html_url || (ownerLogin && projeto.name ? `https://github.com/${ownerLogin}/${projeto.name}` : null);
     const topicos = projeto.topics || projeto.topicos || [];
-    const imagemCapa = projeto.imagens?.[0] ?? projeto.images?.[0];
 
-    const dataCriacao = projeto.created_at
-        ? formatarData(projeto.created_at)
-        : projeto.data?.mes && projeto.data?.ano
-            ? `${projeto.data.mes}/${projeto.data.ano}`
-            : "";
+    const dataCriacao = projeto.created_at ? formatarData(projeto.created_at) : projeto.data?.mes && projeto.data?.ano ? `${projeto.data.mes}/${projeto.data.ano}` : "";
 
-    const dataAtualizacao = projeto.pushed_at
-        ? `Atualizado em ${formatarData(projeto.pushed_at)}`
-        : projeto.atualizado;
+    const dataAtualizacao = projeto.pushed_at ? `Atualizado em ${formatarData(projeto.pushed_at)}` : projeto.atualizado;
 
     return (
         <article className="mx-auto max-w-4xl px-6 py-10 space-y-10">
-            {/* Cabeçalho editorial */}
-            <header className="space-y-6 pb-8 border-b border-white/10">
+            <section className="space-y-6 pb-8 border-b border-white/10">
                 <Link to="/projetos" className="inline-flex items-center gap-2 text-sm text-neutral-400 hover:text-white transition-colors group" >
                     <svg className="w-4 h-4 group-hover:-translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" >
                         <path strokeLinecap="round" strokeLinejoin="round" d="M19 12H5M12 19l-7-7 7-7" />
@@ -146,8 +117,7 @@ export default function DetalhePagina() {
                                     title: projeto.name?.replace(/-/g, " "),
                                     url: window.location.href,
                                 }).catch(() => { });
-                            }} className="inline-flex cursor-pointer items-center gap-2 h-9 px-3.5 rounded-md bg-[#121212] text-neutral-300 border border-[#262626] hover:border-[#404040] hover:text-white text-sm font-medium transition-colors"
-                            >
+                            }} className="inline-flex cursor-pointer items-center gap-2 h-9 px-3.5 rounded-md bg-[#121212] text-neutral-300 border border-[#262626] hover:border-[#404040] hover:text-white text-sm font-medium transition-colors">
                                 <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                                     <circle cx="18" cy="5" r="3" />
                                     <circle cx="6" cy="12" r="3" />
@@ -168,13 +138,21 @@ export default function DetalhePagina() {
                         )}
                     </div>
                 </div>
-            </header>
+            </section>
 
             {projeto.readme && (
                 <section>
                     <ReadmeConteudo markdown={projeto.readme} />
                 </section>
             )}
+
+            <div className="flex overflow-x-auto gap-4 pb-4 snap-x snap-mandatory">
+                {projetos.slice(0, 4).map((repo, index) => (
+                    <div key={repo.id ?? index} className="w-72 sm:w-80 shrink-0 snap-start">
+                        <CardProjeto repo={repo} />
+                    </div>
+                ))}
+            </div>
 
             {topicos.length > 0 && (
                 <footer className="pt-6 border-t border-white/10 flex flex-wrap items-center gap-2">

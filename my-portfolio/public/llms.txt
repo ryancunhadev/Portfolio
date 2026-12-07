@@ -1,143 +1,22 @@
-# Portfólio - Ryan Cunha
+# Ryan Cunha — Desenvolvedor Web Full-Stack
 
-> Portfólio pessoal de Ryan Cunha, desenvolvedor Web Full-Stack, apresentando projetos, experiências, habilidades técnicas e tecnologias utilizadas no desenvolvimento.
+> Portfólio oficial de Ryan Cunha (https://ryancunha.vercel.app). Desenvolvedor especializado na criação de aplicações web modernas, responsivas e performáticas, reunindo projetos práticos, código-fonte, habilidades técnicas e canais de contato.
 
-## Páginas principais
+## Identidade
+
+- **Profissional:** Ryan Cunha
+- **Especialidade:** Desenvolvimento Web Full-Stack (Front-end e Back-end)
+- **Tecnologias:** JavaScript, React, Next.js, Node.js, Tailwind CSS, HTML5, CSS3, Git
+- **Idioma:** Português (pt-BR)
+
+## Páginas
 
 - [Início](https://ryancunha.vercel.app): Portfólio de Ryan Cunha, Desenvolvedor Full Stack.
 - [Projetos](https://ryancunha.vercel.app/projetos): Confira os projetos desenvolvidos por Ryan Cunha.
 - [Sobre](https://ryancunha.vercel.app/sobre): Conheça Ryan Cunha, sua trajetória e experiência como Desenvolvedor Full Stack.
 - [Curriculos / CV](https://ryancunha.vercel.app/curriculos): Confira o currículo de Ryan Cunha.
 
-## Redes Sociais
+## Redes
 
 - [Twitter / X](https://x.com/ryancunhadev)
 - [GitHub](https://github.com/ryancunhadev)
-
-## Projetos
-
-### InterfoneDigital
-
-- Linguagem: CSS
-- Descrição: Descrição indisponível
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/InterfoneDigital
-
-### Caca-niqueis
-
-- Linguagem: CSS
-- Descrição: Descrição indisponível
-- Tópicos: web
-- Repositório: https://github.com/estudos-ryan/Caca-niqueis
-
-### Moeda
-
-- Linguagem: HTML
-- Descrição: Conversora de moeda
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/Moeda
-
-### VerificarCartao
-
-- Linguagem: CSS
-- Descrição: Veja se seu cartão vazou na internet [MEME]
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/VerificarCartao
-
-### Gerador-De-Bordas
-
-- Linguagem: HTML
-- Descrição: Geração de bordas para CSS
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/Gerador-De-Bordas
-
-### Calculadora-JurosCompostos
-
-- Linguagem: HTML
-- Descrição: Calculadora de juros compostos
-- Tópicos: web
-- Repositório: https://github.com/estudos-ryan/Calculadora-JurosCompostos
-
-### CRUD
-
-- Linguagem: JavaScript
-- Descrição: CRUD - (CRIAR, LER, ATUALIZAR e DELETAR)
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/CRUD
-
-### Guitar-Hero
-
-- Linguagem: JavaScript
-- Descrição: Simulador de Guitar Hero
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/Guitar-Hero
-
-### TO-DO-LIST
-
-- Linguagem: CSS
-- Descrição: Descrição indisponível
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/TO-DO-LIST
-
-### delivery-api
-
-- Linguagem: Java
-- Descrição: Descrição indisponível
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/delivery-api
-
-### app-notas
-
-- Linguagem: JavaScript
-- Descrição: O app-notas é um aplicativo móvel em React Native (Expo) para gerenciar notas e estoque pessoal com armazenamento local no dispositivo.
-- Tópicos: mobile
-- Repositório: https://github.com/estudos-ryan/app-notas
-
-### EncurtadorLink
-
-- Linguagem: JavaScript
-- Descrição: Encurtador de Links com Temporarizador
-- Tópicos: api, express-js
-- Repositório: https://github.com/estudos-ryan/EncurtadorLink
-
-### LocalTempMail
-
-- Linguagem: HTML
-- Descrição: Descrição indisponível
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/LocalTempMail
-
-### WebScraper
-
-- Linguagem: JavaScript
-- Descrição: Descrição indisponível
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/WebScraper
-
-### MP3Player
-
-- Linguagem: Java
-- Descrição: MP3 Player criado com JavaFX
-- Tópicos: java, javafx, maven
-- Repositório: https://github.com/estudos-ryan/MP3Player
-
-### ExcelMerge
-
-- Linguagem: TypeScript
-- Descrição: Uma ferramenta que diretamente no navegador, permite importar múltiplas planilhas
-- Tópicos: excel, typescript
-- Repositório: https://github.com/estudos-ryan/ExcelMerge
-
-### YoutubeDownloader
-
-- Linguagem: JavaScript
-- Descrição: Download de vídeos e músicas do YouTube
-- Tópicos: api, express, youtube-downloader
-- Repositório: https://github.com/estudos-ryan/YoutubeDownloader
-
-### NotepadOnline
-
-- Linguagem: JavaScript
-- Descrição: Bloco de notas online simples para criar, editar e compartilhar diretamente pelo navegador.
-- Tópicos: Nenhum informado
-- Repositório: https://github.com/estudos-ryan/NotepadOnline
