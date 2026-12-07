@@ -1,5 +1,4 @@
 import { marked } from "marked";
-import DOMPurify from "isomorphic-dompurify";
 
 const CONFIG = {
     usuario: "ryancunhadev",
@@ -23,10 +22,13 @@ async function buscarReadme(owner, repo, branch = "main") {
 
         const imagens = new Set();
         const htmlBruto = marked.parse(await res.text(), { gfm: true, breaks: true });
-        const html = DOMPurify.sanitize(htmlBruto).replace(
+        const html = htmlBruto.replace(
             /<img\b([^>]*?)\bsrc=(["'])(.*?)\2([^>]*)>/gi,
             (_, antes, __, src, depois) => {
-                const url = /^(https?:\/\/|data:)/i.test(src.trim()) ? src.trim().replace(/^https?:\/\/github\.com\/([^/]+)\/([^/]+)\/blob\/(.+)$/i, `${RAW}/$1/$2/$3`) : `${RAW}/${owner}/${repo}/${branch}/${src.trim().replace(/^(\.\/|\/)+/, "")}`;
+                const limpo = src.trim();
+                const url = /^(https?:\/\/|data:)/i.test(limpo)
+                    ? limpo.replace(/^https?:\/\/github\.com\/([^/]+)\/([^/]+)\/blob\/(.+)$/i, `${RAW}/$1/$2/$3`)
+                    : `${RAW}/${owner}/${repo}/${branch}/${limpo.replace(/^(\.\/|\/)+/, "")}`;
                 imagens.add(url);
                 return `<img${antes}src="${url}"${depois}>`;
             }
@@ -45,16 +47,20 @@ export async function GET() {
 
         const [sobre, reposUser = [], ...listasExtras] = await Promise.all([
             fetchJson(`${API}/users/${CONFIG.usuario}`),
-            fetchJson(`${API}/users/${CONFIG.usuario}/repos`),
-            ...CONFIG.orgs.map((org) => fetchJson(`${API}/orgs/${org}/repos`)),
+            fetchJson(`${API}/users/${CONFIG.usuario}/repos?per_page=100`),
+            ...CONFIG.orgs.map((org) => fetchJson(`${API}/orgs/${org}/repos?per_page=100`)),
             ...CONFIG.reposExtras.map((slug) => fetchJson(`${API}/repos/${slug}`)),
         ]);
 
         if (!sobre || !reposUser) throw new Error("Falha na API do GitHub");
 
-        const branchPerfil = reposUser.find((r) => r.name.toLowerCase() === CONFIG.usuario.toLowerCase())?.default_branch || "main";
+        const branchPerfil =
+            reposUser.find((r) => r.name.toLowerCase() === CONFIG.usuario.toLowerCase())?.default_branch || "main";
 
-        const reposFiltrados = [reposUser, ...listasExtras].flat().filter((r) => r && !r.private && (CONFIG.incluirForks || !r.fork) && !ignorados.has(r.name.toLowerCase())).sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at));
+        const reposFiltrados = [reposUser, ...listasExtras]
+            .flat()
+            .filter((r) => r && !r.private && (CONFIG.incluirForks || !r.fork) && !ignorados.has(r.name.toLowerCase()))
+            .sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at));
 
         const [perfil, repositorios] = await Promise.all([
             buscarReadme(CONFIG.usuario, CONFIG.usuario, branchPerfil),
